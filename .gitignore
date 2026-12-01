@@ -7,4 +7,6 @@ venv/
 
 **/checkpoints/*
 !**/checkpoints/README.md
-**/outputs/
+**/outputs/*
+!random_forest/outputs/*_predictions.npz
+!random_forest/outputs/*_submission.csv
