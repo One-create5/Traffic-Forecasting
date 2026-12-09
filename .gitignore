@@ -5,5 +5,8 @@ __pycache__/
 .venv/
 venv/
 
-**/checkpoints/
-**/outputs/
+**/checkpoints/*
+!**/checkpoints/README.md
+**/outputs/*
+!random_forest/outputs/*_predictions.npz
+!random_forest/outputs/*_submission.csv

@@ -26,6 +26,7 @@ clean_data/      group's cleaned data: training mean/std, time features,
                  nearest-neighbor tables, sensor metadata
 shared/          code every model uses (numpy, pandas, matplotlib only, NO PyTorch)
 gcn_gru/         Juan's GCN-GRU model: code, tests, and notebooks
+random_forest/   Harish's Random Forest baseline: notebook and figures
 <your_model>/    one folder per model, same idea
 ```
 
